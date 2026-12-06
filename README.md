@@ -1,29 +1,53 @@
-# Welcome to your Lovable project
+# Tnaqqol
 
-This project was built with [Lovable](https://lovable.dev).
+Live bus departures, delays and alternatives across Tunisia.
 
-## Build with Lovable
+## Stack
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
+- TanStack Start + TanStack Router
+- React 19
+- Tailwind CSS 4
+- Vite 8
+- Nitro
 
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
+## Requirements
+
+- Node.js 20.19 or newer
+- npm
 
 ## Development
 
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
 ```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
+npm install
 npm run dev
 ```
 
-## Built with
+Open <http://localhost:5173>.
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+## Build and run
+
+```sh
+npm run build
+npm run start
+```
+
+The production server reads `PORT` when it is set and otherwise uses Nitro's
+default port.
+
+## Scripts
+
+| Script               | Purpose                             |
+| -------------------- | ----------------------------------- |
+| `npm run dev`        | Start the Vite development server   |
+| `npm run build`      | Build the client and server bundles |
+| `npm run start`      | Run the production server           |
+| `npm run lint`       | Run ESLint                          |
+| `npm run typecheck`  | Run the TypeScript compiler         |
+| `npm run test`       | Run the test suite once             |
+| `npm run test:watch` | Run the test suite in watch mode    |
+| `npm run format`     | Format the project with Prettier    |
+
+## Notes
+
+The route map uses Google Maps' embed view, so map tiles need an internet
+connection.

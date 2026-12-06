@@ -1,8 +1,10 @@
 node_modules
 dist
 .output
+.wrangler
+.nitro
+.tanstack
 .vinxi
 pnpm-lock.yaml
 package-lock.json
-bun.lock
 routeTree.gen.ts

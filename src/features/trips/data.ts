@@ -1,0 +1,123 @@
+import type { Bus } from "./types";
+
+export const CITIES = [
+  "Tunis",
+  "Sousse",
+  "Sfax",
+  "Nabeul",
+  "Bizerte",
+  "Monastir",
+  "Kairouan",
+  "Gabès",
+];
+
+export const BUSES: Bus[] = [
+  {
+    id: "1",
+    line: "TRANSTU 20",
+    from: "Tunis",
+    to: "Sousse",
+    dep: "07:15",
+    eta: 4,
+    delay: 0,
+    status: "on-time",
+    seats: 12,
+    operator: "SNTRI",
+  },
+  {
+    id: "2",
+    line: "SNTRI 102",
+    from: "Tunis",
+    to: "Sousse",
+    dep: "07:40",
+    eta: 18,
+    delay: 25,
+    status: "late",
+    seats: 5,
+    operator: "SNTRI",
+    issue: "Heavy traffic on A1 near Hammamet",
+  },
+  {
+    id: "3",
+    line: "SNTRI 118",
+    from: "Tunis",
+    to: "Sousse",
+    dep: "08:10",
+    eta: 0,
+    delay: 0,
+    status: "cancelled",
+    seats: 0,
+    operator: "SNTRI",
+    issue: "Mechanical breakdown",
+  },
+  {
+    id: "4",
+    line: "Louage",
+    from: "Tunis",
+    to: "Sousse",
+    dep: "Now",
+    eta: 6,
+    delay: 0,
+    status: "on-time",
+    seats: 3,
+    operator: "Station Moncef Bey",
+  },
+  {
+    id: "5",
+    line: "SNCFT Train",
+    from: "Tunis",
+    to: "Sousse",
+    dep: "08:30",
+    eta: 52,
+    delay: 10,
+    status: "late",
+    seats: 40,
+    operator: "SNCFT",
+    issue: "Signal delay at Bir Bou Regba",
+  },
+  {
+    id: "6",
+    line: "SNTRI 210",
+    from: "Tunis",
+    to: "Sfax",
+    dep: "07:30",
+    eta: 9,
+    delay: 0,
+    status: "on-time",
+    seats: 20,
+    operator: "SNTRI",
+  },
+  {
+    id: "7",
+    line: "SRTGN 33",
+    from: "Tunis",
+    to: "Nabeul",
+    dep: "07:50",
+    eta: 14,
+    delay: 40,
+    status: "late",
+    seats: 8,
+    operator: "SRTGN",
+    issue: "Road works in Grombalia",
+  },
+  {
+    id: "8",
+    line: "Louage",
+    from: "Tunis",
+    to: "Nabeul",
+    dep: "Now",
+    eta: 3,
+    delay: 0,
+    status: "on-time",
+    seats: 2,
+    operator: "Bab Alioua",
+  },
+];
+
+export function getBusesForRoute(from: string, to: string): Bus[] {
+  return BUSES.filter((bus) => bus.from === from && bus.to === to);
+}
+
+export function countProblems(buses: readonly Bus[]): number {
+  return buses.filter((bus) => bus.status !== "on-time").length;
+}
