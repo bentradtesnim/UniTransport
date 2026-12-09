@@ -10,12 +10,12 @@ import type { Bus } from "@/features/trips/types";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Tnaqqol — Live buses in Tunisia" },
+      { title: "UniTransport — Live buses in Tunisia" },
       {
         name: "description",
         content: "See available buses, live delays and alternatives when something goes wrong.",
       },
-      { property: "og:title", content: "Tnaqqol — Live buses in Tunisia" },
+      { property: "og:title", content: "UniTransport — Live buses in Tunisia" },
       {
         property: "og:description",
         content: "Available buses, delays and smart alternatives across Tunisia.",
@@ -45,9 +45,14 @@ function Index() {
             <span className="inline-block h-2 w-2 rounded-full bg-accent animate-pulse" /> Live ·
             Tunisie
           </div>
-          <h1 className="mt-3 font-display text-4xl sm:text-5xl">
-            Tnaqqol <span className="opacity-60 text-2xl">تنقّل</span>
-          </h1>
+          <div className="mt-3 flex items-center gap-3">
+            <img
+              src="/logo.png"
+              alt=""
+              className="h-12 w-12 shrink-0 rounded-xl shadow-sm"
+            />
+            <h1 className="font-display text-4xl sm:text-5xl">UniTransport</h1>
+          </div>
           <p className="mt-2 max-w-md opacity-85">
             Find your bus, see delays live, and get a plan B when things go wrong.
           </p>

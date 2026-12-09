@@ -78,13 +78,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Tnaqqol — Tunisia transport" },
+      { title: "UniTransport — Tunisia transport" },
       { name: "description", content: "Live buses, delays and alternatives in Tunisia" },
       { name: "theme-color", content: "#b7191c" },
-      { property: "og:title", content: "Tnaqqol — Tunisia transport" },
+      { property: "og:title", content: "UniTransport — Tunisia transport" },
       { property: "og:description", content: "Live buses, delays and alternatives in Tunisia" },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: "/logo.png" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "/logo.png" },
     ],
     links: [
       {
@@ -95,8 +97,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Inter:wght@400;500;600;700&display=swap",
       },
+      { rel: "icon", href: "/logo.png", type: "image/png" },
       { rel: "icon", href: "/favicon.ico", sizes: "32x32" },
-      { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       { rel: "manifest", href: "/site.webmanifest" },
     ],
